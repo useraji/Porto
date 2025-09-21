@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui"; 
+
+@theme {
+  --color-pertama: #0f172a; 
+  --color-back: #0a1930 ; 
+};
